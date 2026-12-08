@@ -1,0 +1,71 @@
+[
+ {
+  "id": "d1",
+  "text": "Das muss heute noch zu Frau Ahrens.",
+  "voice": "kerstin",
+  "length_scale": 1.0,
+  "sub": "Das muss heute noch zu Frau Ahrens."
+ },
+ {
+  "id": "d2",
+  "text": "Kein Problem.",
+  "voice": "eva_k",
+  "length_scale": 1.0,
+  "sub": "Kein Problem."
+ },
+ {
+  "id": "n1",
+  "text": "Berlin, Dienstagmittag.",
+  "voice": "thorsten",
+  "length_scale": 1.12,
+  "sub": "Berlin, Dienstagmittag."
+ },
+ {
+  "id": "n2",
+  "text": "Wo Autos stehen, rollt Kurbel weiter.",
+  "voice": "thorsten",
+  "length_scale": 1.1,
+  "sub": "Wo Autos stehen, rollt Kurbel weiter."
+ },
+ {
+  "id": "n3",
+  "text": "Ohne Stau. Ohne Parkplatzsuche. Ohne Abgase.",
+  "voice": "thorsten",
+  "length_scale": 1.08,
+  "sub": "Ohne Stau. Ohne Parkplatzsuche. Ohne Abgase.",
+  "asr": "Ohne Stau, ohne Parkplatz Suche, ohne Abgasen.",
+  "note": "heard Abgasen/Parkplatz Suche; whisper-small quirk"
+ },
+ {
+  "id": "d3",
+  "text": "Schon da? Vielen Dank!",
+  "voice": "ramona",
+  "length_scale": 1.0,
+  "sub": "Schon da? Vielen Dank!"
+ },
+ {
+  "id": "n4",
+  "text": "Noch am selben Tag. Mit dem Lastenrad.",
+  "voice": "thorsten",
+  "length_scale": 1.1,
+  "sub": "Noch am selben Tag. Mit dem Lastenrad."
+ },
+ {
+  "id": "n5",
+  "text": "Vierundneunzig Prozent pünktlich im Zeitfenster.",
+  "voice": "thorsten",
+  "length_scale": 1.15,
+  "sub": "Vierundneunzig Prozent pünktlich im Zeitfenster.",
+  "asr": "94% pünktlich in Zeitfenster",
+  "note": "voice re-generated at 1.15"
+ },
+ {
+  "id": "n6",
+  "text": "Kurbel. Berlin liefert schneller mit dem Rad.",
+  "voice": "thorsten",
+  "length_scale": 1.12,
+  "sub": "Kurbel. Berlin liefert schneller mit dem Rad.",
+  "asr": "Cobble, Berlin liefert schneller mit dem Rad.",
+  "note": "brand name at line start heard as Cobble; mid-line Kurbel (n2) passes"
+ }
+]

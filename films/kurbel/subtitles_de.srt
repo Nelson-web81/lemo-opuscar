@@ -1,0 +1,35 @@
+1
+00:00:00,100 --> 00:00:02,600
+Apotheke am Kanal: Das muss heute noch zu Frau Ahrens.
+
+2
+00:00:02,600 --> 00:00:04,760
+Kurbel: Kein Problem.
+
+3
+00:00:05,600 --> 00:00:08,250
+Berlin, Dienstagmittag.
+
+4
+00:00:09,900 --> 00:00:13,120
+Wo Autos stehen, rollt Kurbel weiter.
+
+5
+00:00:17,300 --> 00:00:21,710
+Ohne Stau. Ohne Parkplatzsuche. Ohne Abgase.
+
+6
+00:00:26,600 --> 00:00:28,970
+Frau Ahrens: Schon da? Vielen Dank!
+
+7
+00:00:31,500 --> 00:00:34,880
+Noch am selben Tag. Mit dem Lastenrad.
+
+8
+00:00:35,100 --> 00:00:38,550
+94 Prozent pünktlich im Zeitfenster.
+
+9
+00:00:40,300 --> 00:00:43,690
+Kurbel. Berlin liefert schneller mit dem Rad.

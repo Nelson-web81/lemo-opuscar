@@ -1,0 +1,18 @@
+Kurbel – „Noch heute“ (2.5D Pixel Art, Lemo-Opuscar style library)
+
+Name, logo (bike mark), colours and figures: Kurbel landing page by Nelson (sample business).
+
+Fonts
+- Cinzel — Natanael Gama, SIL Open Font License 1.1 (src/fonts/OFL-Cinzel.txt), via Google Fonts
+- Cormorant Garamond — Christian Thalmann, SIL Open Font License 1.1 (src/fonts/OFL-CormorantGaramond.txt), via Google Fonts
+
+Voices (Piper TTS, German models, run offline; models from the sherpa-onnx releases)
+- Narrator: Thorsten (de_DE-thorsten-high), Thorsten-Voice dataset by Thorsten Müller, CC0
+- Pharmacist: Kerstin (de_DE-kerstin-low), Courier: Eva K (de_DE-eva_k-x_low), Frau Ahrens: Ramona (de_DE-ramona-low) — licences of their datasets as given on each model's MODEL_CARD ("See URL": rhasspy/piper-voices on Hugging Face)
+- Piper: MIT licence (rhasspy/piper)
+
+Music and sound
+- Original score, written for this film, played with samples from the Lemo-Opuscar sample packs:
+  Samples (CC0): FreePats project (freepats.zenvoid.org), VS Chamber Orchestra: Community Edition (Versilian Studios), Versilian Community Sample Library (Versilian Studios)
+- Ambience and foley: synthesised in code (core/audio/sfx.py)
+- Speech check: Whisper small (OpenAI, MIT) via sherpa-onnx
