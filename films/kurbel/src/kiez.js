@@ -63,6 +63,15 @@ export function buildKiez() {
   for (const z of [-5.75, 6.1]) scene.add(mesh(new THREE.BoxGeometry(400, .4, z < 0 ? 3.5 : 3.2).translate(0, -.05, z), mS, { cast: false }));
   const yardC = new PX(96, 96), YR = ramp(['#1c1e22', '#262a2e', '#30363a', '#3a4246']); yardC.fill((x, y) => YR(.45 + (fbm(x * .08, y * .08, 12) - .5) * .6 + (h2(x, y, 3) - .5) * .2, x, y));
   const yard = mesh(new THREE.BoxGeometry(1400, .3, 1400).translate(0, -.42, 0), mat(yardC.done()), { cast: false }); scene.add(yard);
+  // a small park on the canal side, south of the street (reads as a green patch on the map)
+  const grassC = new PX(96, 96), GR = ramp(['#1e2618', '#2a3420', '#38442a', '#4a5634', '#5e6a3e']), PA = ramp(['#4a4038', '#5e544a', '#72685c']);
+  grassC.fill((x, y) => { let v = .45 + (fbm(x * .1, y * .1, 21) - .5) * .7 + (h2(x, y, 4) - .5) * .25; if (h2(x >> 1, y >> 1, 8) > .97) return [150, 96, 40]; return GR(v, x, y); });
+  const park = mesh(new THREE.BoxGeometry(119, .3, 22.4).translate(-30.5, -.3, 18.9), mat(grassC.done()), { cast: false }); scene.add(park);
+  const pathC = new PX(48, 48); pathC.fill((x, y) => PA(.5 + (h2(x, y, 5) - .5) * .5, x, y)); const pathM = mat(pathC.done());
+  [[-60, 16, 40, 2.2, .2], [-20, 20, 50, 2.2, -.12], [12, 16, 24, 2.0, .5]].forEach(([x, z, L, w, r]) => { const p = mesh(new THREE.BoxGeometry(L, .3, w).translate(0, -.12, 0), pathM, { cast: false }); p.position.set(x, 0, z); p.rotation.y = r; scene.add(p); });
+  const sand = mesh(new THREE.BoxGeometry(8, .3, 6).translate(-44, -.1, 22), mat((() => { const P = new PX(48, 48), R = ramp(['#8a7450', '#a48c64', '#bca47a']); P.fill((x, y) => R(.5 + (h2(x, y, 2) - .5) * .6, x, y)); return P.done(); })()), { cast: false }); scene.add(sand);
+  const benchM = mat(woodPlanks(48, 48, { pw: 6, len: 48, seed: 3 }));
+  [[-58, 12], [-30, 24], [-4, 26], [16, 11]].forEach(([x, z]) => { const b = box(1.8, .5, .5, benchM); b.position.set(x, 0, z); scene.add(b); });
   // lane markings: dashed centre line + bike-lane edge
   const lm = new THREE.MeshBasicMaterial({ color: '#c8c8c0' });
   for (let x = -200; x < 200; x += 6) { const d = new THREE.Mesh(new THREE.PlaneGeometry(3, .14), lm); d.rotation.x = -Math.PI / 2; d.position.set(x, .012, -.1); scene.add(d); }
